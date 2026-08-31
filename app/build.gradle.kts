@@ -1,5 +1,4 @@
-// Copyright 2026, SiyoX contributors
-// SPDX-License-Identifier: Apache-2.0
+
 
 plugins {
     alias(libs.plugins.androidApplication)
@@ -17,8 +16,11 @@ android {
         versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-    }
 
+        ndk {
+            abiFilters += setOf("arm64-v8a")
+        }
+    }
 
     buildTypes {
         release {
@@ -78,7 +80,6 @@ android {
     }
 }
 
-// 彻底禁用 ART Profile / Baseline Profile 生成，移除 assets/dexopt
 tasks.matching { it.name.contains("ArtProfile") || it.name.contains("BaselineProfile") }.configureEach {
     enabled = false
 }
@@ -87,6 +88,5 @@ dependencies {
     implementation("androidx.core:core:1.15.0")
     implementation("androidx.appcompat:appcompat:1.7.0")
 
-    // Xposed API (provided at runtime by LSPosed/Xposed framework)
-    compileOnly("de.robv.android.xposed:api:82")
+compileOnly("de.robv.android.xposed:api:82")
 }
