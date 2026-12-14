@@ -1,23 +1,49 @@
+import java.util.Properties
 
 plugins {
     alias(libs.plugins.androidApplication)
 }
 
+val localProperties = Properties().apply {
+    val propertiesFile = rootProject.file("local.properties")
+    if (propertiesFile.isFile) {
+        propertiesFile.reader(Charsets.UTF_8).use { load(it) }
+    }
+}
+
 android {
-    namespace = "XiYue.SiyoX"
+    namespace = "XiYue.SiyoX.Lite"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "XiYue.SiyoX"
+        applicationId = "XiYue.SiyoX.Lite"
         minSdk = 26
         targetSdk = 35
-        versionCode = 3
-        versionName = "1.0.3"
+        versionCode = 4
+        versionName = "1.0.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         ndk {
             abiFilters += setOf("arm64-v8a")
+        }
+
+        externalNativeBuild {
+            cmake {
+                arguments += listOf("-DANDROID_STL=c++_static")
+            }
+        }
+    }
+
+    val releaseStoreFile = localProperties.getProperty("siyox.signing.storeFile")
+    if (!releaseStoreFile.isNullOrBlank()) {
+        signingConfigs.create("release") {
+            storeFile = file(releaseStoreFile)
+            storePassword = localProperties.getProperty("siyox.signing.storePassword")
+            keyAlias = localProperties.getProperty("siyox.signing.keyAlias")
+            keyPassword = localProperties.getProperty("siyox.signing.keyPassword")
+            enableV1Signing = true
+            enableV2Signing = true
         }
     }
 
@@ -25,7 +51,7 @@ android {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
-            signingConfig = null
+            signingConfig = signingConfigs.findByName("release")
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
@@ -44,8 +70,8 @@ android {
     }
 
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_21
-        targetCompatibility = JavaVersion.VERSION_21
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
     }
 
     buildFeatures {
@@ -55,6 +81,12 @@ android {
     externalNativeBuild {
         cmake {
             path = file("src/main/cpp/CMakeLists.txt")
+        }
+    }
+
+    packaging {
+        jniLibs {
+            excludes += "**/libc++_shared.so"
         }
     }
 
@@ -88,6 +120,10 @@ android {
 
 tasks.matching { it.name.contains("ArtProfile") || it.name.contains("BaselineProfile") }.configureEach {
     enabled = false
+}
+
+tasks.withType<JavaCompile> {
+    options.encoding = "UTF-8"
 }
 
 dependencies {

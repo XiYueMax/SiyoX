@@ -1,7 +1,7 @@
 
 @file:Suppress("UnstableApiUsage")
 
-rootProject.name = "SiyoX"
+rootProject.name = "SiyoX Lite"
 
 pluginManagement {
     repositories {

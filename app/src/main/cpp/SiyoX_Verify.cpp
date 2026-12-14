@@ -313,71 +313,71 @@ static void parse_t3_host_and_path(const char* host_cfg, const char* code_cfg, s
 }
 extern "C" {
 JNIEXPORT jint JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetActiveVerifyType(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetActiveVerifyType(JNIEnv *env, jclass clazz) {
     return SIYOX_ACTIVE_VERIFY_TYPE;
 }
 JNIEXPORT jint JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetVersionCode(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetVersionCode(JNIEnv *env, jclass clazz) {
     return SIYOX_VERSION_CODE;
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetClientName(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetClientName(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_CLIENT_NAME);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetClientAuthor(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetClientAuthor(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_CLIENT_AUTHOR);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetDefaultNoticeTitle(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetDefaultNoticeTitle(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_DEFAULT_NOTICE_TITLE);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetDefaultNoticeContent(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetDefaultNoticeContent(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_DEFAULT_NOTICE_CONTENT);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetDefaultUpdateTitle(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetDefaultUpdateTitle(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_DEFAULT_UPDATE_TITLE);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetDefaultUpdateLog(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetDefaultUpdateLog(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_DEFAULT_UPDATE_LOG);
 }
 JNIEXPORT jboolean JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEnableMd5Verify(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEnableMd5Verify(JNIEnv *env, jclass clazz) {
     return SIYOX_ENABLE_MD5_VERIFY ? JNI_TRUE : JNI_FALSE;
 }
 JNIEXPORT jboolean JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEnableLoginVideoReplace(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEnableLoginVideoReplace(JNIEnv *env, jclass clazz) {
     return SIYOX_ENABLE_LOGIN_VIDEO_REPLACE ? JNI_TRUE : JNI_FALSE;
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetLoginVideoUrl(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetLoginVideoUrl(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_LOGIN_VIDEO_URL);
 }
 JNIEXPORT jboolean JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEnableWatermark(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEnableWatermark(JNIEnv *env, jclass clazz) {
     return SIYOX_ENABLE_WATERMARK ? JNI_TRUE : JNI_FALSE;
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetWatermarkText(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetWatermarkText(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_WATERMARK_TEXT);
 }
 JNIEXPORT jboolean JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetAllowPanelToggleWatermark(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetAllowPanelToggleWatermark(JNIEnv *env, jclass clazz) {
     return SIYOX_ALLOW_PANEL_TOGGLE_WATERMARK ? JNI_TRUE : JNI_FALSE;
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEpicAppKey(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEpicAppKey(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_EPIC_APP_KEY);
 }
 JNIEXPORT jint JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEpicPort(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEpicPort(JNIEnv *env, jclass clazz) {
     return SIYOX_EPIC_PORT;
 }
 JNIEXPORT jobjectArray JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEpicHosts(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEpicHosts(JNIEnv *env, jclass clazz) {
     size_t count = SIYOX_EPIC_HOSTS_COUNT;
     jclass string_class = env->FindClass("java/lang/String");
     jobjectArray array = env->NewObjectArray((jsize)count, string_class, nullptr);
@@ -389,7 +389,7 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeGetEpicHosts(JNIEnv *env, jclass clazz)
     return array;
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetT3ConfigJson(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetT3ConfigJson(JNIEnv *env, jclass clazz) {
     char json[4096];
     snprintf(json, sizeof(json),
         "{"
@@ -411,7 +411,7 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeGetT3ConfigJson(JNIEnv *env, jclass cla
     return env->NewStringUTF(json);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetWeiYanConfigJson(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetWeiYanConfigJson(JNIEnv *env, jclass clazz) {
     char json[4096];
     snprintf(json, sizeof(json),
         "{"
@@ -435,7 +435,7 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeGetWeiYanConfigJson(JNIEnv *env, jclass
     return env->NewStringUTF(json);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetDefaultResourcesJson(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetDefaultResourcesJson(JNIEnv *env, jclass clazz) {
     std::string json = "[";
     size_t count = SIYOX_DEFAULT_RESOURCES_COUNT;
     for (size_t i = 0; i < count; i++) {
@@ -453,23 +453,23 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeGetDefaultResourcesJson(JNIEnv *env, jc
     return env->NewStringUTF(json.c_str());
 }
 JNIEXPORT jboolean JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEnableEntityKiller(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEnableEntityKiller(JNIEnv *env, jclass clazz) {
     return SIYOX_ENTITY_KILLER_ENABLE ? JNI_TRUE : JNI_FALSE;
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetDefaultEntityKillerPatterns(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetDefaultEntityKillerPatterns(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_ENTITY_KILLER_PATTERNS);
 }
 JNIEXPORT jboolean JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEnableCustomEntityKiller(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEnableCustomEntityKiller(JNIEnv *env, jclass clazz) {
     return SIYOX_ENTITY_KILLER_ENABLE_CUSTOM ? JNI_TRUE : JNI_FALSE;
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeGetEntityKillerPatterns(JNIEnv *env, jclass clazz) {
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeGetEntityKillerPatterns(JNIEnv *env, jclass clazz) {
     return env->NewStringUTF(SIYOX_ENTITY_KILLER_PATTERNS);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeT3VerifyCard(
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeT3VerifyCard(
         JNIEnv *env,
         jclass clazz,
         jstring card_str,
@@ -516,7 +516,7 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeT3VerifyCard(
     return env->NewStringUTF(final_resp.c_str());
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeT3FetchNotice(
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeT3FetchNotice(
         JNIEnv *env,
         jclass clazz) {
     std::string host, path;
@@ -548,7 +548,7 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeT3FetchNotice(
     return env->NewStringUTF(final_resp.c_str());
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeT3Heartbeat(
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeT3Heartbeat(
         JNIEnv *env,
         jclass clazz,
         jstring card_str,
@@ -584,7 +584,7 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeT3Heartbeat(
     return env->NewStringUTF(result_json.c_str());
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeVerifyCard(
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeVerifyCard(
         JNIEnv *env,
         jclass clazz,
         jint verify_type,
@@ -642,7 +642,7 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeVerifyCard(
     return env->NewStringUTF(result_json);
 }
 JNIEXPORT jstring JNICALL
-Java_XiYue_SiyoX_data_NativeVerify_nativeFetchNotice(
+Java_XiYue_SiyoX_Lite_data_NativeVerify_nativeFetchNotice(
         JNIEnv *env,
         jclass clazz,
         jint verify_type) {
@@ -679,7 +679,7 @@ Java_XiYue_SiyoX_data_NativeVerify_nativeFetchNotice(
             snprintf(result_json, sizeof(result_json), "{\"code\":-1,\"msg\":\"Native C 获取微验公告失败\"}");
         }
     } else {
-        snprintf(result_json, sizeof(result_json), "{\"code\":200,\"msg\":\"欢迎使用 SiyoX 模块！\"}");
+        snprintf(result_json, sizeof(result_json), "{\"code\":200,\"msg\":\"欢迎使用 SiyoX Lite 模块！\"}");
     }
     return env->NewStringUTF(result_json);
 }

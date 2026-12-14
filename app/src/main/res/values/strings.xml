@@ -1,7 +1,7 @@
 <resources>
-    <string name="app_name">SiyoX</string>
+    <string name="app_name">SiyoX Lite</string>
     <string name="app_desc">Minecraft Xposed Module</string>
-    <string name="verify_title">SiyoX 授权验证</string>
+    <string name="verify_title">SiyoX Lite 授权验证</string>
     <string name="verify_hint">请输入卡密</string>
     <string name="verify_btn">立即验证</string>
     <string name="verify_success">验证成功，正在进入游戏…</string>
